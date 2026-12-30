@@ -1,6 +1,4 @@
-/**
- * assets/js/utils.js — helpers compartilhados por todos os módulos.
- */
+/** helpers compartilhados por todos os módulos. */
 const Utils = {
   hoje() {
     return new Date().toISOString().slice(0, 10);
@@ -27,11 +25,7 @@ const Utils = {
 
   escapeHtml(str) {
     if (str === null || str === undefined) return '';
-    return String(str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;');
+    return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   },
 
   nl2br(str) {

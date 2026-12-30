@@ -1,5 +1,4 @@
 /**
- * assets/js/app.js
  * Roteador simples baseado em hash + renderização de navegação lateral.
  * Cada módulo expõe `render(container, params)` e é chamado pelo router.
  */
@@ -58,7 +57,7 @@ const Router = {
       return;
     }
 
-    // Redesenho da MESMA tela (tempo real, salvar campo): mantém a posição de rolagem.
+    // Redesenho da mesma tela (tempo real, salvar campo): mantém a posição de rolagem.
     // Navegação para outra tela começa do topo, como antes.
     const mesmaTela = JSON.stringify(this.current) === JSON.stringify({ route, params });
     const rolagem = mesmaTela ? window.scrollY : 0;
@@ -104,17 +103,18 @@ const Router = {
   _updateNav(route) {
     const alertCount = AlertsEngine.gerar().length;
     const nav = Utils.qs('sidebar-nav');
-    nav.innerHTML = NAV_ITEMS.filter((item) => !item.adminOnly || Auth.ehAdmin()).map((item) => {
-      const active = route === item.route ? 'active' : '';
-      const badge =
-        item.badgeKey && alertCount > 0 ? `<span class="nav-badge">${alertCount}</span>` : '';
-      const grupo = item.grupo ? `<div class="nav-grupo">${item.grupo}</div>` : '';
-      return `${grupo}<div class="nav-item ${active}" data-route="${item.route}">
+    nav.innerHTML = NAV_ITEMS.filter((item) => !item.adminOnly || Auth.ehAdmin())
+      .map((item) => {
+        const active = route === item.route ? 'active' : '';
+        const badge = item.badgeKey && alertCount > 0 ? `<span class="nav-badge">${alertCount}</span>` : '';
+        const grupo = item.grupo ? `<div class="nav-grupo">${item.grupo}</div>` : '';
+        return `${grupo}<div class="nav-item ${active}" data-route="${item.route}">
         <span class="nav-icon">${icone(item.icon)}</span>
         <span>${item.label}</span>
         ${badge}
       </div>`;
-    }).join('');
+      })
+      .join('');
     nav.querySelectorAll('.nav-item').forEach((el) => {
       el.addEventListener('click', () => Router.navigate(el.dataset.route));
     });
@@ -124,15 +124,24 @@ const Router = {
     const base = TITLES[route] || ['Qualidade 10S', ''];
     let title = base[0];
     let sub = base[1];
-    if (route === 'vistorias' && params.id === 'nova') { title = 'Nova Vistoria'; sub = 'Cadastro completo em etapas'; }
-    if (route === 'vistorias' && params.id && params.id !== 'nova') { title = 'Detalhes da Vistoria'; sub = 'Edição e acompanhamento'; }
+    if (route === 'vistorias' && params.id === 'nova') {
+      title = 'Nova Vistoria';
+      sub = 'Cadastro completo em etapas';
+    }
+    if (route === 'vistorias' && params.id && params.id !== 'nova') {
+      title = 'Detalhes da Vistoria';
+      sub = 'Edição e acompanhamento';
+    }
     if (route === 'auditorias-10s' && params.id) {
       const a = Auditorias10SQuery.obter(params.id);
       title = a ? `${a.rodada}ª auditoria · Área ${a.area_numero ?? '?'}` : 'Auditoria 10S';
       sub = 'Checklist, plano de ação e nota do prefeito';
       if (params.extra === 'relatorio') sub = 'Relatório oficial · impressão A4 · salvar em PDF';
     }
-    if (route === 'relatorios' && params.id && !['vistorias', 'auditorias'].includes(params.id)) { title = 'Relatório de Vistoria'; sub = 'Visualização oficial · impressão A4 · compartilhamento'; }
+    if (route === 'relatorios' && params.id && !['vistorias', 'auditorias'].includes(params.id)) {
+      title = 'Relatório de Vistoria';
+      sub = 'Visualização oficial · impressão A4 · compartilhamento';
+    }
     Utils.qs('topbar-title').textContent = title;
     Utils.qs('topbar-sub').textContent = sub;
   },

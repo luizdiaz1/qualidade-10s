@@ -1,6 +1,3 @@
-/**
- * modules/dashboard/dashboard.js
- */
 const DashboardModule = {
   render(container) {
     const vistorias = VistoriasQuery.listar();
@@ -106,7 +103,7 @@ const DashboardModule = {
               <div class="alert-title">${Utils.escapeHtml(a.titulo)}</div>
               <div class="alert-detail">${Utils.escapeHtml(a.detalhe)}</div>
             </div>
-          </div>`
+          </div>`,
         )
         .join('')}
     </div>`;
