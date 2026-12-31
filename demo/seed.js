@@ -4,88 +4,87 @@ window.DEMO_USER = { id: 'demo-admin', email: 'qualidade@exemplo.com', nome: 'An
 
 (function () {
   var D = window.DemoData;
-  var FOTOS = {
-    prateleira: 'demo/fotos/prateleira-desorganizada.jpg',
-    corredor: 'demo/fotos/corredor-obstruido.jpg',
-    piso: 'demo/fotos/piso-molhado.jpg',
-    extintor: 'demo/fotos/extintor-obstruido.jpg',
-    mesa: 'demo/fotos/mesa-documentos.jpg',
-    cabos: 'demo/fotos/cabos-soltos.jpg',
-    caixas: 'demo/fotos/caixas-identificadas.jpg',
-    organizada: 'demo/fotos/prateleira-organizada.jpg',
-  };
+  var FOTOS = window.DEMO_FOTOS;
   var MODELOS = [
     {
+      foto: 'passagem',
+      areas: ['Armazém', 'Expedição', 'Recebimento'],
+      local: 'passagem lateral',
+      desc: 'Caixas empilhadas no piso, encostadas na passagem.',
+      risco: 'Queda de caixas sobre quem passa e bloqueio da rota de fuga.',
+      acao: 'Guardar as caixas nas estantes e demarcar a área de espera.',
+      sensos: ['Organização', 'Disciplina'],
+      crit: 'Alta',
+    },
+    {
       foto: 'prateleira',
-      area: 'Armazém — Rua B',
-      desc: 'Caixas fora do endereço e volumes no chão em frente à prateleira.',
-      risco: 'Avaria de produto e dificuldade de separação.',
-      acao: 'Reendereçar volumes e liberar a área frontal da prateleira.',
+      areas: ['Expedição', 'Armazém', 'Almoxarifado'],
+      local: 'Rua B',
+      desc: 'Carrinhos encostados na estante e caixas fora do endereço.',
+      risco: 'Avaria de produto e demora na separação.',
+      acao: 'Reendereçar as caixas e criar vaga fixa para os carrinhos.',
       sensos: ['Organização', 'Utilização'],
       crit: 'Média',
     },
     {
-      foto: 'corredor',
-      area: 'Expedição — Doca 3',
-      desc: 'Palete parado no corredor de circulação de empilhadeiras.',
-      risco: 'Risco de colisão e bloqueio de rota de fuga.',
-      acao: 'Definir área demarcada para paletes em espera.',
-      sensos: ['Segurança', 'Organização'],
-      crit: 'Alta',
-    },
-    {
-      foto: 'piso',
-      area: 'Recebimento',
-      desc: 'Piso molhado próximo à câmara fria sem sinalização.',
-      risco: 'Escorregamento e queda de colaboradores.',
-      acao: 'Instalar sinalização fixa e rotina de secagem a cada turno.',
-      sensos: ['Segurança', 'Limpeza'],
-      crit: 'Crítica',
-    },
-    {
-      foto: 'extintor',
-      area: 'Armazém — Rua D',
-      desc: 'Acesso ao extintor obstruído por caixas.',
-      risco: 'Atraso na resposta a princípio de incêndio.',
-      acao: 'Demarcar área livre de 1 m em frente aos extintores.',
-      sensos: ['Segurança', 'Disciplina'],
-      crit: 'Alta',
-    },
-    {
       foto: 'mesa',
-      area: 'Escritório Administrativo',
-      desc: 'Documentos acumulados sem identificação na estação de trabalho.',
+      areas: ['Escritório Administrativo', 'Oficina da Frota', 'Recebimento'],
+      local: 'posto de trabalho',
+      desc: 'Documentos acumulados sem identificação sobre a mesa.',
       risco: 'Perda de documentos e retrabalho.',
       acao: 'Criar pastas por assunto e rotina semanal de descarte.',
       sensos: ['Utilização', 'Padronização'],
       crit: 'Baixa',
     },
     {
+      foto: 'extintor',
+      areas: ['Escritório Administrativo', 'Armazém', 'Oficina da Frota', 'Almoxarifado'],
+      local: 'parede do acesso',
+      desc: 'Extintor sem placa de sinalização e sem demarcação.',
+      risco: 'Demora para localizar o extintor em um princípio de incêndio.',
+      acao: 'Instalar a placa e demarcar 1 m livre em frente ao extintor.',
+      sensos: ['Padronização', 'Treinamento'],
+      crit: 'Alta',
+    },
+    {
+      foto: 'piso',
+      areas: ['Recebimento', 'Oficina da Frota', 'Almoxarifado'],
+      local: 'passagem de pedestres',
+      desc: 'Piso molhado na passagem, com placa no lugar da correção.',
+      risco: 'Escorregamento e queda de colaboradores.',
+      acao: 'Corrigir a origem da água e secar o piso a cada turno.',
+      sensos: ['Limpeza', 'Disciplina'],
+      crit: 'Crítica',
+    },
+    {
       foto: 'cabos',
-      area: 'Oficina da Frota',
-      desc: 'Cabos de equipamentos soltos na área de circulação.',
+      areas: ['Escritório Administrativo', 'Oficina da Frota', 'Almoxarifado'],
+      local: 'ponto de rede',
+      desc: 'Cabos soltos e embolados no chão, junto ao ponto de rede.',
       risco: 'Tropeço e dano aos equipamentos.',
-      acao: 'Instalar canaletas e organizar pontos de energia.',
-      sensos: ['Segurança', 'Conservação'],
+      acao: 'Instalar canaletas e identificar cada cabo.',
+      sensos: ['Organização', 'Limpeza'],
       crit: 'Média',
     },
     {
-      foto: 'prateleira',
-      area: 'Almoxarifado',
-      desc: 'Materiais sem etiqueta de identificação.',
-      risco: 'Uso de material errado e tempo perdido na busca.',
-      acao: 'Etiquetar posições com código e descrição do item.',
+      foto: 'paletes',
+      areas: ['Armazém', 'Expedição', 'Almoxarifado'],
+      local: 'nível superior',
+      desc: 'Paletes no nível superior sem etiqueta de endereço visível.',
+      risco: 'Separação errada e tempo perdido na busca.',
+      acao: 'Etiquetar as posições com código e descrição do item.',
       sensos: ['Padronização', 'Organização'],
       crit: 'Baixa',
     },
     {
-      foto: 'mesa',
-      area: 'Refeitório',
-      desc: 'Utensílios e itens pessoais deixados sobre as mesas após o horário.',
-      risco: 'Condições inadequadas de higiene.',
-      acao: 'Reforçar orientação e incluir checagem no fechamento.',
-      sensos: ['Limpeza', 'Disciplina'],
-      crit: 'Baixa',
+      foto: 'avaria',
+      areas: ['Recebimento', 'Expedição'],
+      local: 'Área externa',
+      desc: 'Volume frágil deixado do lado de fora, sem conferência.',
+      risco: 'Avaria e extravio de mercadoria.',
+      acao: 'Levar volumes frágeis direto para a área de conferência.',
+      sensos: ['Disciplina', 'Economia e Combate aos Desperdícios'],
+      crit: 'Média',
     },
   ];
   var AREAS = ['Armazém', 'Expedição', 'Recebimento', 'Escritório Administrativo', 'Oficina da Frota', 'Almoxarifado'];
@@ -124,8 +123,12 @@ window.DEMO_USER = { id: 'demo-admin', email: 'qualidade@exemplo.com', nome: 'An
         updated_at: D.ts(off, 17),
       });
       var n = D.int(2, 4);
+      var daArea = MODELOS.filter(function (modelo) {
+        return modelo.areas.indexOf(area) >= 0;
+      });
+      n = Math.min(n, daArea.length);
       for (var k = 0; k < n; k++) {
-        var m = MODELOS[(vi * 3 + k) % MODELOS.length];
+        var m = daArea[(vi * 2 + k) % daArea.length];
         var ncid = vid + '-nc' + (k + 1);
         var prazo = off + D.int(10, 25);
         var st;
@@ -135,7 +138,7 @@ window.DEMO_USER = { id: 'demo-admin', email: 'qualidade@exemplo.com', nome: 'An
           id: ncid,
           vistoria_id: vid,
           numero: k + 1,
-          area_local: m.area,
+          area_local: area + ', ' + m.local,
           responsavel: D.pick(PESSOAS),
           prazo: D.day(prazo),
           criticidade: m.crit,
@@ -158,17 +161,18 @@ window.DEMO_USER = { id: 'demo-admin', email: 'qualidade@exemplo.com', nome: 'An
         evid.push({
           id: ncid + '-f1',
           nc_id: ncid,
-          foto_url: FOTOS[m.foto],
+          foto_url: FOTOS[m.foto].url,
           storage_path: null,
           nome_arquivo: m.foto + '.jpg',
           created_at: D.ts(off, 11),
           updated_at: D.ts(off, 11),
         });
-        if (st === 'Concluída')
+        var depois = { mesa: 'arquivo' }[m.foto];
+        if (st === 'Concluída' && depois)
           evid.push({
             id: ncid + '-f2',
             nc_id: ncid,
-            foto_url: m.foto === 'prateleira' ? FOTOS.organizada : FOTOS.caixas,
+            foto_url: FOTOS[depois].url,
             storage_path: null,
             nome_arquivo: 'depois.jpg',
             created_at: D.ts(prazo - 2, 15),
@@ -260,7 +264,7 @@ window.DEMO_USER = { id: 'demo-admin', email: 'qualidade@exemplo.com', nome: 'An
           nao_conformidade: m.desc,
           acao: m.acao,
           responsavel: D.pick(PESSOAS),
-          onde: m.area,
+          onde: m.areas[0] + ', ' + m.local,
           prazo_previsto: D.day(a.off + 15),
           prazo_realizado: stA === 'Concluída' ? D.day(a.off + D.int(7, 14)) : null,
           status: stA,

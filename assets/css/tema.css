@@ -4,13 +4,13 @@
  * verde, âmbar e vermelho só para situação.
  */
 :root {
-  --font: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  --font: Arial, 'Liberation Sans', Helvetica, sans-serif;
   --fs-h1: 22px;
   --fs-h2: 17px;
   --fs-h3: 16px;
-  --fs-body: 15px;
-  --fs-label: 14px;
-  --fs-caption: 13.5px;
+  --fs-body: 16px;
+  --fs-label: 15px;
+  --fs-caption: 15px;
   --verde: #0e5e6f;
   --verde-escuro: #0a4653;
   --verde-claro: #e0eef1;
@@ -149,7 +149,7 @@ h4 {
 }
 .nav-grupo {
   padding: 16px 10px 5px;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--text-3);
 }
 .nav-item {
@@ -177,7 +177,7 @@ h4 {
   display: none;
 }
 .nav-item .nav-badge {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 600;
   border-radius: 3px;
   padding: 0 6px;
@@ -188,12 +188,12 @@ h4 {
 }
 .user-nome {
   color: var(--ink);
-  font-size: 14px;
+  font-size: 15px;
 }
 .user-role,
 .user-role.role-admin {
   color: var(--text-3);
-  font-size: 13px;
+  font-size: 15px;
 }
 .btn-sair {
   color: var(--text-2);
@@ -251,7 +251,7 @@ h4 {
   min-height: 0;
   padding-right: 0;
   margin-bottom: 4px;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
 }
 .kpi-card .kpi-value {
@@ -277,7 +277,7 @@ table.data-table {
 }
 table.data-table th {
   padding: 9px 16px;
-  font-size: 13.5px;
+  font-size: 15px;
 }
 table.data-table td {
   padding: 10px 16px;
@@ -286,7 +286,7 @@ table.data-table td {
   font-variant-numeric: tabular-nums;
 }
 .tag {
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 600;
   padding: 1px 8px;
   border-radius: 3px;
@@ -302,7 +302,7 @@ table.data-table td {
   transform: none;
 }
 .btn-sm {
-  font-size: 14px;
+  font-size: 15px;
 }
 .btn-ghost {
   color: var(--link);
@@ -359,7 +359,7 @@ table.data-table td {
 }
 .login-brand span {
   color: var(--text-3);
-  font-size: 13.5px;
+  font-size: 15px;
   letter-spacing: 0;
 }
 .login-card h1 {
@@ -394,7 +394,7 @@ table.data-table td {
   background: var(--nav-on);
   color: var(--nav-on-fg);
   font-weight: 600;
-  font-size: 14px;
+  font-size: 15px;
 }
 .alert-item {
   border-left: 1px solid var(--line);

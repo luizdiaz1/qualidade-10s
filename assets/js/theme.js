@@ -1,6 +1,6 @@
 /**
  * Tema claro/escuro. Carregado no <head> para aplicar o tema antes da primeira pintura.
- * - Sem escolha salva: tema claro.
+ * - Sem escolha salva: tema escuro.
  * - Clique no botão #theme-toggle: alterna e guarda a escolha neste navegador.
  * Não toca em dados, Supabase nem rotas.
  */
@@ -16,7 +16,7 @@
     }
   }
   function atual() {
-    return salvo() || 'light';
+    return salvo() || 'dark';
   }
   function aplicar(tema) {
     root.setAttribute('data-theme', tema);

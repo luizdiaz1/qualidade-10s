@@ -19,13 +19,6 @@ const RelatoriosModule = {
     const nVist = VistoriasQuery.listar().length;
     const nAud = Auditorias10SQuery.listar().length;
     container.innerHTML = `
-      <div class="report-selector-head">
-        <div>
-          <div class="eyebrow">DOCUMENTOS DA QUALIDADE</div>
-          <h2>Relatórios do sistema</h2>
-          <p>Visualize, imprima em A4 ou compartilhe os relatórios oficiais da empresa.</p>
-        </div>
-      </div>
       <div class="tabs">
         <button class="tab-btn ${aba === 'vistorias' ? 'active' : ''}" data-rel-aba="vistorias">Vistorias (${nVist})</button>
         <button class="tab-btn ${aba === 'auditorias' ? 'active' : ''}" data-rel-aba="auditorias">Auditorias 10S (${nAud})</button>
@@ -56,7 +49,7 @@ const RelatoriosModule = {
     const esc = Utils.escapeHtml;
     return `
       <div class="card">
-        <div class="card-title">Auditorias 10S disponíveis</div>
+        
         <div class="table-wrap">
           ${
             auditorias.length
@@ -97,7 +90,7 @@ const RelatoriosModule = {
     const vistorias = VistoriasQuery.listar();
     return `
       <div class="card">
-        <div class="card-title">Vistorias disponíveis</div>
+        
         <div class="table-wrap">
           ${
             vistorias.length
@@ -375,7 +368,7 @@ const RelatoriosModule = {
           <div class="rpt-texto">${txt(nc.descricao)}</div>
         </div>
         <div class="rpt-bloco">
-          <div class="rpt-rotulo">Senso(s) 10S infringido(s)</div>
+          <div class="rpt-rotulo">Sensos 10S infringidos</div>
           <ul class="rpt-sensos">${nc.sensos.map((s) => `<li class="${s.marcado ? 'on' : ''}"><i aria-hidden="true"></i>${esc(s.nome)}</li>`).join('')}</ul>
         </div>
         <div class="rpt-grade g2">

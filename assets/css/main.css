@@ -126,9 +126,9 @@
   --fs-h1: 26px; /* título da página */
   --fs-h2: 18px; /* título de seção */
   --fs-h3: 15px; /* título de card */
-  --fs-body: 14px; /* conteúdo */
-  --fs-label: 12.5px; /* rótulos */
-  --fs-caption: 12.5px; /* informações auxiliares */
+  --fs-body: 16px; /* conteúdo */
+  --fs-label: 15px; /* rótulos */
+  --fs-caption: 15px; /* informações auxiliares */
 
   /* Nomes legados (usados pelo JS e por blocos antigos) */
   --preto: #1f3440;
@@ -498,7 +498,7 @@ code {
   border-radius: var(--r-md);
   color: #c4d3e0;
   cursor: pointer;
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 500;
   margin-bottom: 2px;
   user-select: none;
@@ -539,7 +539,7 @@ code {
   margin-left: auto;
   background: var(--vermelho);
   color: #fff;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   min-width: 20px;
   text-align: center;
@@ -560,14 +560,14 @@ code {
 }
 .user-nome {
   color: #fff;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 .user-role {
-  font-size: 12.5px;
+  font-size: 15px;
   color: #9fb2c3;
 }
 .user-role.role-admin {
@@ -579,7 +579,7 @@ code {
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: var(--r-md);
   padding: 6px 12px;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   transition:
@@ -594,7 +594,7 @@ code {
 .sidebar-footer {
   padding: 10px 18px 14px;
   border-top: 1px solid rgba(255, 255, 255, 0.06);
-  font-size: 12.5px;
+  font-size: 15px;
   line-height: 1.45;
   color: #7d92a5;
 }
@@ -672,7 +672,7 @@ code {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: 0;
   color: var(--verde-texto);
@@ -704,7 +704,7 @@ code {
   color: var(--text-3);
   margin: 0;
   max-width: 62ch;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .section-row {
@@ -744,7 +744,7 @@ code {
   padding: 8px 16px;
   border-radius: var(--r-md);
   border: 1px solid transparent;
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 600;
   line-height: 1.2;
   cursor: pointer;
@@ -834,7 +834,7 @@ code {
 .btn-sm {
   min-height: var(--ctl-h-sm);
   padding: 5px 12px;
-  font-size: 12.5px;
+  font-size: 15px;
 }
 .btn-icon {
   padding: 8px;
@@ -920,7 +920,7 @@ code {
 }
 .kpi-card .kpi-label {
   order: -1;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--text-2);
   font-weight: 600;
   text-transform: none;
@@ -984,7 +984,7 @@ code {
 table.data-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13.5px;
+  font-size: 15px;
   color: var(--text);
 }
 table.data-table th {
@@ -1058,7 +1058,7 @@ tr.row-cancelada td:not(.plano-status):not(.td-acoes) {
   gap: 6px;
   padding: 3px 10px;
   border-radius: var(--r-pill);
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 650;
   line-height: 1.4;
   white-space: nowrap;
@@ -1171,7 +1171,7 @@ textarea {
   border-radius: var(--r-md);
   padding: 9px 12px;
   min-height: var(--ctl-h);
-  font-size: 13.5px;
+  font-size: 15px;
   font-family: inherit;
   background: var(--surface-raised);
   color: var(--text);
@@ -1242,7 +1242,7 @@ input[type='radio'] {
   accent-color: var(--verde);
 }
 input[type='file'] {
-  font-size: 13px;
+  font-size: 15px;
   color: var(--text-2);
   max-width: 100%;
 }
@@ -1255,7 +1255,7 @@ input[type='file']::file-selector-button {
   background: var(--surface-raised);
   color: var(--ink);
   font: inherit;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   transition: background var(--t-fast);
@@ -1278,7 +1278,7 @@ input[type='file']::file-selector-button:hover {
   border: 1px solid var(--line-input);
   border-radius: var(--r-md);
   cursor: pointer;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 500;
   color: var(--text-2);
   transition:
@@ -1313,7 +1313,7 @@ input[type='file']::file-selector-button:hover {
   border: 1px solid var(--line-input);
   border-radius: var(--r-md);
   cursor: pointer;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 650;
   color: var(--text-2);
   transition:
@@ -1350,7 +1350,7 @@ input[type='file']::file-selector-button:hover {
   margin-top: 12px;
   padding: 10px 12px;
   border-radius: var(--r-md);
-  font-size: 13px;
+  font-size: 15px;
   border: 1px solid transparent;
   border-left-width: 4px;
 }
@@ -1400,7 +1400,7 @@ input[type='file']::file-selector-button:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   flex-shrink: 0;
 }
@@ -1450,7 +1450,7 @@ input[type='file']::file-selector-button:hover {
   background: var(--azul);
   color: var(--amarelo);
   font-weight: 800;
-  font-size: 12.5px;
+  font-size: 15px;
   padding: 3px 10px;
   border-radius: var(--r-sm);
 }
@@ -1513,7 +1513,7 @@ input[type='file']::file-selector-button:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
+  font-size: 15px;
   border: none;
   cursor: pointer;
   transition: background var(--t-fast);
@@ -1531,7 +1531,7 @@ input[type='file']::file-selector-button:hover {
   justify-content: center;
   gap: 4px;
   color: var(--text-3);
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
   background: var(--surface-raised);
@@ -1577,7 +1577,7 @@ input[type='file']::file-selector-button:hover {
 .lightbox-counter {
   color: #c3cfd3;
   margin-top: 14px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
 }
 .lightbox-close {
@@ -1743,7 +1743,7 @@ input[type='file']::file-selector-button:hover {
 }
 .alert-item .alert-title {
   font-weight: 650;
-  font-size: 13.5px;
+  font-size: 15px;
   color: var(--ink);
 }
 .alert-item .alert-detail {
@@ -1809,7 +1809,7 @@ input[type='file']::file-selector-button:hover {
 }
 .tab-btn {
   padding: 11px 16px;
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--text-3);
   background: none;
@@ -1846,7 +1846,7 @@ input[type='file']::file-selector-button:hover {
   color: #fff;
   padding: 12px 18px;
   border-radius: var(--r-md);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   box-shadow: var(--shadow-md);
   opacity: 0;
@@ -1944,7 +1944,7 @@ input[type='file']::file-selector-button:hover {
 }
 .login-brand strong {
   display: block;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   line-height: 1.2;
   color: var(--ink);
@@ -1952,7 +1952,7 @@ input[type='file']::file-selector-button:hover {
 }
 .login-brand span {
   display: block;
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--verde-texto);
   letter-spacing: 0;
   font-weight: 700;
@@ -1964,7 +1964,7 @@ input[type='file']::file-selector-button:hover {
 .login-sub {
   color: var(--text-3);
   margin-bottom: 20px;
-  font-size: 13px;
+  font-size: 15px;
 }
 .login-card form {
   display: flex;
@@ -1978,12 +1978,12 @@ input[type='file']::file-selector-button:hover {
   border-left: 4px solid var(--vermelho);
   border-radius: var(--r-md);
   padding: 10px 12px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
 }
 .login-card .btn-primary {
   min-height: 44px;
-  font-size: 14px;
+  font-size: 15px;
 }
 @media (min-width: 1000px) {
   .login-screen {
@@ -2001,7 +2001,7 @@ input[type='file']::file-selector-button:hover {
   color: var(--text-3);
 }
 .au-detalhes {
-  font-size: 12.5px;
+  font-size: 15px;
   max-width: 420px;
 }
 .au-lista {
@@ -2036,7 +2036,7 @@ input[type='file']::file-selector-button:hover {
   justify-content: space-between;
   gap: 12px;
   margin-top: 12px;
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--text-3);
 }
 
@@ -2081,7 +2081,7 @@ input[type='file']::file-selector-button:hover {
   min-width: 140px;
 }
 .chk-total {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--text-2);
   margin-right: 6px;
@@ -2159,7 +2159,7 @@ input[type='file']::file-selector-button:hover {
   border-radius: var(--r-md);
   background: var(--surface);
   color: var(--text-2);
-  font-size: 13px;
+  font-size: 15px;
 }
 .edicao-barra.editando {
   background: var(--st-warn-bg);
@@ -2190,20 +2190,20 @@ input[type='file']::file-selector-button:hover {
   font-size: 20px;
 }
 .report-brand-header .rb-left div {
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--cinza-500);
   letter-spacing: 0;
   text-transform: none;
 }
 .report-brand-header .rb-right {
   text-align: right;
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--cinza-500);
 }
 .report-section-title {
   background: var(--preto);
   color: var(--branco);
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 800;
   text-transform: none;
   letter-spacing: 0;
@@ -2214,7 +2214,7 @@ input[type='file']::file-selector-button:hover {
 .report-nc-title {
   background: var(--verde);
   color: var(--branco);
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 800;
   text-transform: none;
   letter-spacing: 0;
@@ -2244,7 +2244,7 @@ input[type='file']::file-selector-button:hover {
   border-right: none;
 }
 .report-grid .rg-label {
-  font-size: 12.5px;
+  font-size: 15px;
   text-transform: none;
   color: var(--cinza-500);
   font-weight: 700;
@@ -2252,11 +2252,11 @@ input[type='file']::file-selector-button:hover {
   margin-bottom: 3px;
 }
 .report-grid .rg-value {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 700;
 }
 .report-block-label {
-  font-size: 12.5px;
+  font-size: 15px;
   text-transform: none;
   font-weight: 800;
   color: var(--cinza-600);
@@ -2264,7 +2264,7 @@ input[type='file']::file-selector-button:hover {
   margin: 14px 0 4px;
 }
 .report-text {
-  font-size: 13px;
+  font-size: 15px;
   border: 1px solid var(--cinza-200);
   border-radius: var(--radius-sm);
   padding: 10px 12px;
@@ -2275,7 +2275,7 @@ input[type='file']::file-selector-button:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
-  font-size: 13px;
+  font-size: 15px;
 }
 .report-senso-list span {
   display: flex;
@@ -2296,7 +2296,7 @@ input[type='file']::file-selector-button:hover {
   border: 1px solid var(--cinza-200);
 }
 .report-photo-empty {
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--cinza-400);
   font-style: italic;
 }
@@ -2354,7 +2354,7 @@ input[type='file']::file-selector-button:hover {
   font-weight: 700;
 }
 .official-title div {
-  font-size: 12.5px;
+  font-size: 15px;
   color: #1f3440;
   font-weight: 700;
 }
@@ -2369,7 +2369,7 @@ input[type='file']::file-selector-button:hover {
   border-radius: 1px;
 }
 .official-section {
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1;
   padding: 9px 10px;
   color: #fff;
@@ -2415,7 +2415,7 @@ input[type='file']::file-selector-button:hover {
 }
 .official-cell-label {
   padding: 7px 8px 6px;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   color: #1f3440;
   line-height: 1.15;
@@ -2423,21 +2423,21 @@ input[type='file']::file-selector-button:hover {
 }
 .official-cell-value {
   padding: 8px;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.35;
   color: #111;
   min-height: 35px;
 }
 .summary-table .official-cell-value {
   text-align: center;
-  font-size: 14px;
+  font-size: 15px;
 }
 .body-copy {
-  font-size: 13px;
+  font-size: 15px;
   min-height: 100px;
 }
 .official-label {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   color: #1f3440;
   margin: 12px 0 5px;
@@ -2445,7 +2445,7 @@ input[type='file']::file-selector-button:hover {
 }
 .official-observation {
   min-height: 16px;
-  font-size: 12.5px;
+  font-size: 15px;
   color: #111;
   margin-bottom: 2px;
 }
@@ -2463,7 +2463,7 @@ input[type='file']::file-selector-button:hover {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  font-size: 12.5px;
+  font-size: 15px;
   min-height: 100px;
 }
 .senso-list span {
@@ -2495,7 +2495,7 @@ input[type='file']::file-selector-button:hover {
   cursor: zoom-in;
 }
 .photo-title {
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   color: #1f3440;
   margin-bottom: 8px;
@@ -2503,7 +2503,7 @@ input[type='file']::file-selector-button:hover {
 .official-photo-grid.empty {
   display: block;
   padding: 18px;
-  font-size: 12.5px;
+  font-size: 15px;
   color: #7b8790;
 }
 .risk-action {
@@ -2533,7 +2533,7 @@ input[type='file']::file-selector-button:hover {
   width: 100%;
   border-collapse: collapse;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 12.5px;
+  font-size: 15px;
   color: #5b6570;
 }
 .official-action-table th {
@@ -2541,7 +2541,7 @@ input[type='file']::file-selector-button:hover {
   color: #fff;
   padding: 7px 6px;
   border-right: 1px solid #cbd6dc;
-  font-size: 12.5px;
+  font-size: 15px;
 }
 .official-action-table td {
   background: #f3f6f7;
@@ -2559,7 +2559,7 @@ input[type='file']::file-selector-button:hover {
 }
 .efficacy-table .official-cell-value {
   min-height: 58px;
-  font-size: 12.5px;
+  font-size: 15px;
 }
 .efficacy-table hr {
   border: 0;
@@ -2569,7 +2569,7 @@ input[type='file']::file-selector-button:hover {
 .official-footer {
   text-align: right;
   color: #0e5e6f;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
   margin-top: 28px;
 }
@@ -2714,7 +2714,7 @@ body.role-visitante button[data-w] {
 
 /* Relatório da Auditoria 10S (tela) */
 .rel10s-legenda {
-  font-size: 12.5px;
+  font-size: 15px;
   color: #5b6570;
   margin: 8px 0 4px;
 }
@@ -2729,7 +2729,7 @@ body.role-visitante button[data-w] {
   background: #fff5d6;
   color: #1f3440;
   font-weight: 700;
-  font-size: 12.5px;
+  font-size: 15px;
   padding: 7px 8px;
   border-bottom: 1px solid #cbd6dc;
 }
@@ -2756,7 +2756,7 @@ body.role-visitante button[data-w] {
 }
 .rel10s-obs-row td {
   text-align: left !important;
-  font-size: 12.5px;
+  font-size: 15px;
   color: #5b6570;
 }
 .rel10s-nota td:nth-child(1) {
@@ -2777,11 +2777,11 @@ body.role-visitante button[data-w] {
 }
 .rel10s-fx {
   color: #7b8790;
-  font-size: 12.5px;
+  font-size: 15px;
 }
 .rel10s-aviso {
   padding: 9px 10px;
-  font-size: 12.5px;
+  font-size: 15px;
   color: #5b6570;
   background: #f3f6f7;
   border: 1px solid #cbd6dc;
@@ -2895,7 +2895,7 @@ body.role-visitante button[data-w] {
   }
   .kpi-card .kpi-label {
     padding-right: 38px;
-    font-size: 12.5px;
+    font-size: 15px;
   }
   .kpi-card .kpi-value {
     font-size: 26px;
@@ -3001,7 +3001,7 @@ body.role-visitante button[data-w] {
 
   /* tabelas: compactas; a rolagem horizontal fica dentro da própria tabela */
   table.data-table {
-    font-size: 12.5px;
+    font-size: 15px;
   }
   table.data-table th,
   table.data-table td {
@@ -3069,7 +3069,7 @@ body.role-visitante button[data-w] {
     display: none;
   }
   .report-selector-head p {
-    font-size: 13.5px;
+    font-size: 15px;
   }
 }
 
@@ -4310,7 +4310,7 @@ body.view-travada #view-root textarea:disabled {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 13.5px;
+  font-size: 15px;
   color: var(--text-2);
   cursor: pointer;
   user-select: none;
@@ -4348,7 +4348,7 @@ svg {
 .kpi-card .kpi-value .tag {
   white-space: normal;
   max-width: 100%;
-  font-size: 12.5px;
+  font-size: 15px;
   text-align: left;
 }
 .tag {

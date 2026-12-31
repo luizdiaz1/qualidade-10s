@@ -4,26 +4,26 @@
  */
 
 const NAV_ITEMS = [
-  { route: 'dashboard', icon: 'layout-dashboard', label: 'Dashboard' },
+  { route: 'dashboard', icon: 'layout-dashboard', label: 'Painel' },
   { route: 'vistorias', icon: 'clipboard-list', grupo: 'Vistorias', label: 'Vistorias' },
-  { route: 'nao-conformidades', icon: 'triangle-alert', label: 'Não Conformidades' },
+  { route: 'nao-conformidades', icon: 'triangle-alert', label: 'Não conformidades' },
   { route: 'acompanhamento', icon: 'target', label: 'Acompanhamento' },
   { route: 'evidencias', icon: 'image', label: 'Evidências' },
   { route: 'relatorios', icon: 'file-text', label: 'Relatórios' },
   { route: 'auditorias-10s', icon: 'list-checks', grupo: 'Programa 10S', label: 'Auditorias 10S' },
-  { route: 'alertas', icon: 'bell', label: 'Central de Alertas', badgeKey: 'total' },
+  { route: 'alertas', icon: 'bell', label: 'Alertas', badgeKey: 'total' },
   { route: 'usuarios', icon: 'users', grupo: 'Administração', label: 'Usuários', adminOnly: true },
   { route: 'auditoria', icon: 'history', label: 'Log de atividades', adminOnly: true },
 ];
 
 const TITLES = {
-  dashboard: ['Dashboard', 'Visão geral das vistorias e não conformidades'],
-  vistorias: ['Vistorias', 'Lista, filtros e acompanhamento das vistorias realizadas'],
-  'nao-conformidades': ['Não Conformidades', 'Todas as NCs cadastradas, independente da vistoria'],
+  dashboard: ['Painel', ''],
+  vistorias: ['Vistorias', 'Inspeções feitas em cada área'],
+  'nao-conformidades': ['Não conformidades', 'De todas as vistorias'],
   acompanhamento: ['Acompanhamento', 'Ações corretivas em andamento'],
   evidencias: ['Evidências', 'Fotos cadastradas em todas as vistorias'],
-  relatorios: ['Relatórios', 'Vistorias e auditorias 10S · visualização, impressão A4 e compartilhamento'],
-  alertas: ['Central de Alertas', 'Pontos que exigem atenção imediata'],
+  relatorios: ['Relatórios', 'Para ver, imprimir ou compartilhar'],
+  alertas: ['Alertas', 'Críticas em aberto e prazos vencidos'],
   usuarios: ['Usuários', 'Cadastro de usuários e perfis de acesso'],
   'auditorias-10s': ['Auditorias 10S', 'Checklist dos 10 sensos, plano de ação e nota do prefeito'],
   auditoria: ['Log de atividades', 'Registro de acessos e alterações feitas no sistema'],

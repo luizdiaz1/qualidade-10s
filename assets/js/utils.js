@@ -1,7 +1,8 @@
 /** helpers compartilhados por todos os módulos. */
 const Utils = {
   hoje() {
-    return new Date().toISOString().slice(0, 10);
+    // 'sv' devolve AAAA-MM-DD no fuso de quem usa; toISOString viraria o dia à noite
+    return new Date().toLocaleDateString('sv');
   },
 
   formatarData(iso) {

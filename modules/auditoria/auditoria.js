@@ -186,7 +186,7 @@ const AuditoriaModule = {
 
     const mostrados = Math.min((this._pagina + 1) * POR_PAGINA, this._total);
     const rodape = Utils.qs('au-rodape');
-    rodape.innerHTML = `<span>Mostrando ${mostrados} de ${this._total} registro(s)</span>
+    rodape.innerHTML = `<span>Mostrando ${mostrados} de ${this._total}</span>
       ${mostrados < this._total ? '<button class="btn btn-secondary btn-sm" id="au-mais">Carregar mais</button>' : ''}`;
     const mais = Utils.qs('au-mais');
     if (mais) {

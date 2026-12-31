@@ -52,8 +52,8 @@ const UsuariosModule = {
     container.innerHTML = `
       <div class="section-row" style="margin-top:0">
         <div>
-          <h2>Usuários (${usuarios.length})</h2>
-          <div class="hint-inline">${ativos} ativo(s) · Administrador altera tudo; Visitante apenas consulta.</div>
+          <h2>${ativos} de ${usuarios.length} ativos</h2>
+          <div class="hint-inline">Administrador altera tudo, visitante só consulta</div>
         </div>
         <button class="btn btn-primary" id="u-novo">+ Novo usuário</button>
       </div>

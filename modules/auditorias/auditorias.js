@@ -131,7 +131,7 @@ const Auditorias10SModule = {
         const nAcoes = Auditorias10SQuery.acoes(a.id).length;
         if (
           !Utils.confirmar(
-            `Excluir a ${a.rodada}ª auditoria da Área ${a.area_numero ?? '?'} (${Utils.formatarData(a.data)})?\n\nO checklist e ${nAcoes} ação(ões) do plano também serão apagados. Isso não pode ser desfeito.`,
+            `Excluir a ${a.rodada}ª auditoria da Área ${a.area_numero ?? '?'} (${Utils.formatarData(a.data)})?\n\nO checklist e as ações do plano (${nAcoes}) também serão apagados. Isso não pode ser desfeito.`,
           )
         )
           return;
@@ -332,7 +332,7 @@ const Auditorias10SModule = {
     const falta = [];
     if (calc.nc.nota === null) falta.push('NCs aceitas');
     if (calc.chk.nota === null) falta.push('pontos do checklist');
-    if (calc.comp.faltando) falta.push(`${calc.comp.faltando} nota(s) comportamental(is)`);
+    if (calc.comp.faltando) falta.push(`notas comportamentais (${calc.comp.faltando})`);
     return 'Nota geral incompleta — falta: ' + falta.join(', ');
   },
 
@@ -435,7 +435,7 @@ const Auditorias10SModule = {
           nota: compFaltaTudo ? null : calc.comp.total,
           notaTxt: compFaltaTudo ? '—' : N.fmt(calc.comp.total),
           detalhe: calc.comp.faltando
-            ? `${calc.comp.faltando} critério(s) sem nota`
+            ? `Critérios sem nota: ${calc.comp.faltando}`
             : `${CRITERIOS_COMPORTAMENTAIS.length} critérios avaliados`,
           ponderado: N.fmt(calc.ponderadoComp),
         },

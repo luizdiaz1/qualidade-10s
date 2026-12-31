@@ -15,16 +15,17 @@ const EvidenciasModule = {
       <div class="filter-bar">
         <div class="field search"><label>Buscar por área</label><input type="search" id="ev-busca" placeholder="Ex: Expedição"></div>
       </div>
-      <div class="foto-grid" id="ev-grid" style="grid-template-columns:repeat(auto-fill, minmax(160px, 1fr));"></div>
+      <div class="foto-grid" id="ev-grid"></div>
     `;
 
     const pintar = (lista) => {
       Utils.qs('ev-grid').innerHTML = lista
         .map(
           (e, i) => `
-          <div class="foto-thumb" style="aspect-ratio:4/3" data-idx="${i}">
-            <img src="${e.foto_url}">
-          </div>`,
+          <figure class="ev-item">
+            <div class="foto-thumb" data-idx="${i}"><img src="${e.foto_url}" alt="Evidência em ${Utils.escapeHtml(e.nc_area || 'setor não informado')}" loading="lazy"></div>
+            <figcaption>${Utils.escapeHtml(e.nc_area || 'Setor não informado')}<small>${e.vistoria_data !== '-' ? Utils.formatarData(e.vistoria_data) : 'Sem data'}, NC ${String(e.nc_numero).padStart(2, '0')}</small></figcaption>
+          </figure>`,
         )
         .join('');
 

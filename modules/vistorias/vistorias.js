@@ -75,7 +75,7 @@ const VistoriasModule = {
           <td>${Utils.escapeHtml(v.area_local)}</td>
           <td>${Utils.escapeHtml(v.setor_processo)}</td>
           <td>${Utils.escapeHtml(v.realizada_por)}</td>
-          <td>${resumo.total} NC${resumo.criticas ? ` <span class="tag tag-critica">${resumo.criticas} crítica(s)</span>` : ''}</td>
+          <td>${resumo.total} NC${resumo.criticas ? ` <span class="tag tag-critica">${resumo.criticas} ${resumo.criticas === 1 ? 'crítica' : 'críticas'}</span>` : ''}</td>
           <td><span class="tag ${Utils.statusClass(v.status)}">${v.status}</span></td>
           <td class="table-actions">
             <button class="btn btn-ghost btn-sm" data-act="ver" data-id="${v.id}">Visualizar</button>
@@ -257,7 +257,7 @@ const VistoriasModule = {
         </div>
 
         <div class="field" style="margin-top:14px">
-          <label>Senso(s) 10S infringido(s)</label>
+          <label>Sensos 10S infringidos</label>
           <div class="checkbox-grid">
             ${SensosQuery.nomes()
               .map(
@@ -309,7 +309,7 @@ const VistoriasModule = {
                 <strong>NC ${String(i + 1).padStart(2, '0')} — ${Utils.escapeHtml(nc.area_local) || '—'}</strong>
                 <span class="tag ${Utils.criticidadeClass(nc.criticidade)}" style="margin-left:8px">${nc.criticidade}</span>
                 <p style="margin-top:8px">${Utils.escapeHtml(nc.descricao) || '<em>Sem descrição</em>'}</p>
-                <p style="color:var(--cinza-500); font-size:12px;">${nc.fotos.length} foto(s) anexada(s) · ${nc.sensos.length} senso(s) 10S selecionado(s)</p>
+                <p style="color:var(--cinza-500); ">Fotos: ${nc.fotos.length}. Sensos marcados: ${nc.sensos.length}.</p>
               </div>`,
               )
               .join('')
@@ -614,7 +614,7 @@ const VistoriasModule = {
         </div>
         <div class="field" style="margin-top:14px"><label>Descrição do desvio</label><textarea data-f="descricao">${Utils.escapeHtml(nc.descricao)}</textarea></div>
         <div class="field" style="margin-top:14px">
-          <label>Senso(s) 10S infringido(s)</label>
+          <label>Sensos 10S infringidos</label>
           <div class="checkbox-grid">
             ${SensosQuery.nomes()
               .map(
